@@ -1,0 +1,3 @@
+/home/ikasle_sudo/Documentos/Aplicacion_Pfinal/build/CMakeFiles/Aplicacion_Pfinal.elf.dir
+/home/ikasle_sudo/Documentos/Aplicacion_Pfinal/build/CMakeFiles/edit_cache.dir
+/home/ikasle_sudo/Documentos/Aplicacion_Pfinal/build/CMakeFiles/rebuild_cache.dir
